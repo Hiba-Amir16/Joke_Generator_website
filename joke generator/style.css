@@ -1,0 +1,91 @@
+body {
+    background: linear-gradient(120deg, #ffe5ec 0%, #ffd6e0 20%, #cde7ff 40%, #d4f1f4 60%, #e0ffe5 80%, #fff7d6 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.rainbow-header {
+    background: #a3cef1;
+    padding: 32px 0 18px 0;
+    text-align: center;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.rainbow-header h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff;
+    margin: 0;
+    text-shadow: 0 2px 8px rgba(163,206,241,0.2);
+}
+.container {
+    max-width: 400px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+}
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+.joke-box {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #e9ecef;
+    border-radius: 8px;
+    min-height: 80px;
+    border: 4px solid;
+    border-image: linear-gradient(90deg, #6a0572, #ab2187, #1a2980, #26d0ce, #ff6e7f, #f7971e, #ffd200) 1;
+    transition: box-shadow 0.4s, transform 0.4s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.joke-box:hover {
+    box-shadow: 0 8px 24px rgba(171,33,135,0.18), 0 2px 8px rgba(0,0,0,0.08);
+    transform: scale(1.03);
+}
+}
+#new-joke {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+#new-joke:hover {
+    background: #0056b3;
+}
+#setup {
+    font-weight: bold;
+}
+#punchline {
+    margin-top: 10px;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .container {
+        max-width: 98vw;
+        padding: 8vw 2vw;
+    }
+    .rainbow-header {
+        padding: 10vw 0 5vw 0;
+        border-bottom-left-radius: 12vw;
+        border-bottom-right-radius: 12vw;
+    }
+    .joke-box {
+        padding: 8vw 2vw;
+        border-radius: 4vw;
+    }
+    #new-joke {
+        padding: 4vw 10vw;
+        border-radius: 2vw;
+    }
+}
